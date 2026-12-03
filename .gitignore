@@ -1,0 +1,27 @@
+# .gitignore — fichiers à NE PAS envoyer sur GitHub (Muwaasala)
+
+# Fichiers de configuration avec mots de passe
+.env
+config.local.php
+
+# Journaux et fichiers temporaires
+*.log
+error_log
+*.tmp
+*.bak
+*~
+
+# Fichiers déposés par les utilisateurs (photos, reçus générés…)
+uploads/
+recus/
+
+# Sauvegardes de base de données contenant de vraies données
+*.sql.gz
+sauvegarde*.sql
+
+# Fichiers système et éditeurs
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
