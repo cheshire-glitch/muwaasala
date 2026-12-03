@@ -1,6 +1,7 @@
 <?php
 // modifier_itineraire.php — Formulaire de modification d'un itinéraire (pré-rempli)
 require_once 'commun.php';
+require_once 'itineraire_commun.php';
 
 $id = (int) ($_GET['id'] ?? 0);
 $st = $pdo->prepare('SELECT id, nom, description, chauffeur_id, vehicule_id FROM itineraires WHERE id = ?');
